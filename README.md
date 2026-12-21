@@ -7,7 +7,7 @@ Open an interactive branch graph in the right panel. The desktop skill uses a lo
 Requires Codex desktop, Python 3.9 or later, and Git.
 
 ```sh
-git clone --branch desktop-skill https://github.com/freakin-sage/git-tree-codex.git
+git clone https://github.com/freakin-sage/git-tree-codex.git
 mkdir -p ~/.codex/skills
 ln -s "$(pwd)/git-tree-codex/skills/git-tree" ~/.codex/skills/git-tree
 ```
