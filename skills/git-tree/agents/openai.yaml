@@ -1,0 +1,4 @@
+interface:
+  display_name: "git-tree"
+  short_description: "Open the interactive Git map in the side panel"
+  default_prompt: "Open $git-tree for this project in the right panel."

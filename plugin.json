@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "git-tree-desktop",
+  "version": "1.0.0",
+  "description": "Explore and control local Git history in the Codex desktop side panel."
+}
